@@ -13,7 +13,7 @@ from database import run_sql
 
 st.set_page_config(
     page_title="AI Database Assistant",
-    page_icon="🤖",
+    page_icon="",
     layout="wide"
 )
 
