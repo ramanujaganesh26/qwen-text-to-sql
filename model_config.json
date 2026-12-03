@@ -1,0 +1,7 @@
+{
+    "name": "Fine-tuned Qwen2.5-0.5B",
+    "kind": "full",
+    "checkpoint": "checkpoint",
+    "base_model": "Qwen/Qwen2.5-0.5B",
+    "hub_repo": "codewith-ram/qwen-sql-trained"
+}

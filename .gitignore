@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+checkpoint/
+checkpoint_full_backup/
+
+*.safetensors
+*.bin
+*.pt
+*.zip
+
+.cache/
