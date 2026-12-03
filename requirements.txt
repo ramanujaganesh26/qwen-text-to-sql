@@ -1,13 +1,10 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.8.0+cpu
+
+torch==2.8.0
 transformers==4.56.2
 peft==0.17.1
-accelerate>=1.4.0,<2.0
-huggingface_hub
+accelerate==1.10.1
+huggingface_hub>=0.34.0,<1.0
 safetensors
 streamlit
 pandas
-fastapi
-uvicorn
-requests
-httpx
